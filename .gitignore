@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+*.o
+*.dSYM/
+
+# Extracted vendor Windows driver binaries (never commit proprietary files)
+extracted/
+
+# Test print artifacts
+*.pxl
+*.ras
+*.pdf
+
+# macOS Finder metadata
+.DS_Store
+._*

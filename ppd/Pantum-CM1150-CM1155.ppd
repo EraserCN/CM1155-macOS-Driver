@@ -1,0 +1,148 @@
+*PPD-Adobe: "4.3"
+*%
+*% Pantum CM1150 / CM1155 Series PPD for macOS CUPS
+*% Reverse-engineered from Pantum Windows PCL6 Driver V1.0.29
+*%
+
+*FormatVersion: "4.3"
+*FileVersion: "1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "PTCM1155.PPD"
+*Product: "(Pantum CM1150/CM1155 Series)"
+*Manufacturer: "Pantum"
+*ModelName: "Pantum CM1150/CM1155 Series"
+*ShortNickName: "Pantum CM1150/CM1155 PCL6"
+*NickName: "Pantum CM1150/CM1155 Series PCL6 (macOS)"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: True
+*DefaultColorSpace: RGB
+*FileSystem: False
+*Throughput: "18"
+*LandscapeOrientation: Plus90
+*TTRasterizer: Type42
+*1284DeviceID: "MFG:Pantum;MDL:CM1155ADN series;CMD:PCLXL,PJL;"
+
+*cupsVersion: 2.0
+*cupsModelNumber: 1155
+*cupsManualCopies: False
+*cupsFilter: "application/vnd.cups-raster 0 /Library/Printers/Pantum/CM1155/Filter/rastertopantum"
+*cupsLanguages: "en"
+
+*OpenUI *PageSize/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: A4
+*PageSize A4/A4: "<</PageSize[595 842]/ImagingBBox null>>setpagedevice"
+*PageSize Letter/US Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*PageSize Legal/US Legal: "<</PageSize[612 1008]/ImagingBBox null>>setpagedevice"
+*PageSize Executive/Executive: "<</PageSize[522 756]/ImagingBBox null>>setpagedevice"
+*PageSize A5/A5: "<</PageSize[420 595]/ImagingBBox null>>setpagedevice"
+*PageSize A6/A6: "<</PageSize[297 420]/ImagingBBox null>>setpagedevice"
+*PageSize B5/JIS B5: "<</PageSize[516 729]/ImagingBBox null>>setpagedevice"
+*PageSize 16K/16K (195x270mm): "<</PageSize[553 765]/ImagingBBox null>>setpagedevice"
+*PageSize FanFoldGermanLegal/Folio: "<</PageSize[612 936]/ImagingBBox null>>setpagedevice"
+*PageSize Statement/Statement: "<</PageSize[396 612]/ImagingBBox null>>setpagedevice"
+*PageSize Env10/Envelope #10: "<</PageSize[297 684]/ImagingBBox null>>setpagedevice"
+*PageSize EnvDL/Envelope DL: "<</PageSize[312 624]/ImagingBBox null>>setpagedevice"
+*PageSize EnvC5/Envelope C5: "<</PageSize[459 649]/ImagingBBox null>>setpagedevice"
+*PageSize EnvMonarch/Envelope Monarch: "<</PageSize[279 540]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: A4
+*PageRegion A4/A4: "<</PageSize[595 842]/ImagingBBox null>>setpagedevice"
+*PageRegion Letter/US Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*PageRegion Legal/US Legal: "<</PageSize[612 1008]/ImagingBBox null>>setpagedevice"
+*PageRegion Executive/Executive: "<</PageSize[522 756]/ImagingBBox null>>setpagedevice"
+*PageRegion A5/A5: "<</PageSize[420 595]/ImagingBBox null>>setpagedevice"
+*PageRegion A6/A6: "<</PageSize[297 420]/ImagingBBox null>>setpagedevice"
+*PageRegion B5/JIS B5: "<</PageSize[516 729]/ImagingBBox null>>setpagedevice"
+*PageRegion 16K/16K (195x270mm): "<</PageSize[553 765]/ImagingBBox null>>setpagedevice"
+*PageRegion FanFoldGermanLegal/Folio: "<</PageSize[612 936]/ImagingBBox null>>setpagedevice"
+*PageRegion Statement/Statement: "<</PageSize[396 612]/ImagingBBox null>>setpagedevice"
+*PageRegion Env10/Envelope #10: "<</PageSize[297 684]/ImagingBBox null>>setpagedevice"
+*PageRegion EnvDL/Envelope DL: "<</PageSize[312 624]/ImagingBBox null>>setpagedevice"
+*PageRegion EnvC5/Envelope C5: "<</PageSize[459 649]/ImagingBBox null>>setpagedevice"
+*PageRegion EnvMonarch/Envelope Monarch: "<</PageSize[279 540]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: A4
+*ImageableArea A4: "12 12 583 830"
+*ImageableArea Letter: "12 12 600 780"
+*ImageableArea Legal: "12 12 600 996"
+*ImageableArea Executive: "12 12 510 744"
+*ImageableArea A5: "12 12 408 583"
+*ImageableArea A6: "12 12 285 408"
+*ImageableArea B5: "12 12 504 717"
+*ImageableArea 16K: "12 12 541 753"
+*ImageableArea FanFoldGermanLegal: "12 12 600 924"
+*ImageableArea Statement: "12 12 384 600"
+*ImageableArea Env10: "12 12 285 672"
+*ImageableArea EnvDL: "12 12 300 612"
+*ImageableArea EnvC5: "12 12 447 637"
+*ImageableArea EnvMonarch: "12 12 267 528"
+
+*DefaultPaperDimension: A4
+*PaperDimension A4: "595 842"
+*PaperDimension Letter: "612 792"
+*PaperDimension Legal: "612 1008"
+*PaperDimension Executive: "522 756"
+*PaperDimension A5: "420 595"
+*PaperDimension A6: "297 420"
+*PaperDimension B5: "516 729"
+*PaperDimension 16K: "553 765"
+*PaperDimension FanFoldGermanLegal: "612 936"
+*PaperDimension Statement: "396 612"
+*PaperDimension Env10: "297 684"
+*PaperDimension EnvDL: "312 624"
+*PaperDimension EnvC5: "459 649"
+*PaperDimension EnvMonarch: "279 540"
+
+*OpenUI *ColorModel/Color Mode: PickOne
+*OrderDependency: 10 AnySetup *ColorModel
+*DefaultColorModel: RGB
+*ColorModel RGB/Color: "<</cupsColorOrder 0/cupsColorSpace 1/cupsBitsPerColor 8/HWResolution[600 600]>>setpagedevice"
+*ColorModel Gray/Grayscale (Mono): "<</cupsColorOrder 0/cupsColorSpace 0/cupsBitsPerColor 8/HWResolution[600 600]>>setpagedevice"
+*CloseUI: *ColorModel
+
+*OpenUI *Resolution/Resolution: PickOne
+*OrderDependency: 10 AnySetup *Resolution
+*DefaultResolution: 600dpi
+*Resolution 600dpi/600 dpi: "<</HWResolution[600 600]>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenUI *Duplex/2-Sided Printing: PickOne
+*OrderDependency: 10 AnySetup *Duplex
+*DefaultDuplex: None
+*Duplex None/Off (1-Sided): "<</Duplex false>>setpagedevice"
+*Duplex DuplexNoTumble/Long-Edge Binding: "<</Duplex true/Tumble false>>setpagedevice"
+*Duplex DuplexTumble/Short-Edge Binding: "<</Duplex true/Tumble true>>setpagedevice"
+*CloseUI: *Duplex
+
+*OpenUI *MediaType/Media Type: PickOne
+*OrderDependency: 10 AnySetup *MediaType
+*DefaultMediaType: Plain
+*MediaType Plain/Plain Paper: "<</MediaType(Plain)>>setpagedevice"
+*MediaType Thick/Thick Paper: "<</MediaType(Thick)>>setpagedevice"
+*MediaType Cardstock/Cardstock: "<</MediaType(Cardstock)>>setpagedevice"
+*MediaType Envelope/Envelope: "<</MediaType(Envelope)>>setpagedevice"
+*MediaType Labels/Labels: "<</MediaType(Labels)>>setpagedevice"
+*MediaType Transparency/Transparency: "<</MediaType(Transparency)>>setpagedevice"
+*MediaType Thin/Thin Paper: "<</MediaType(Thin)>>setpagedevice"
+*MediaType Cotton/Cotton: "<</MediaType(Cotton)>>setpagedevice"
+*CloseUI: *MediaType
+
+*OpenUI *PantumDensity/Print Density: PickOne
+*OrderDependency: 10 AnySetup *PantumDensity
+*DefaultPantumDensity: Normal
+*PantumDensity Light/Light: ""
+*PantumDensity Normal/Normal: ""
+*PantumDensity Dark/Dark: ""
+*CloseUI: *PantumDensity
+
+*DefaultFont: Courier
+*Font Courier: Standard "(1.05)" Standard ROM
+*Font Helvetica: Standard "(1.05)" Standard ROM
+*Font Times-Roman: Standard "(1.05)" Standard ROM
